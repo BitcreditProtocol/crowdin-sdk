@@ -12,3 +12,11 @@ updates:
     ignore:
       - dependency-name: "*" # Ignore all major updates
         update-types: [ "version-update:semver-major" ]
+  # the example app's Gradle wrapper (with its checksum), AGP and Kotlin
+  - package-ecosystem: "gradle"
+    directory: "/example/android"
+    schedule:
+      interval: "monthly"
+    ignore:
+      - dependency-name: "*" # Ignore all major updates
+        update-types: [ "version-update:semver-major" ]
